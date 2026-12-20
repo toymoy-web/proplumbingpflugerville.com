@@ -40,6 +40,15 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
   .service-hero-early-call > a { max-inline-size: 100%; }
 }
 </style>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -97,6 +106,8 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 <div class="kick">Local Causes</div><h2>Local Causes in Pflugerville</h2>
 <p>Older Pflugerville homes with original 1980s and 1990s single-handle shower valves often have worn cartridges that cause temperature swings or won't fully shut off. Homeowners frequently discover this only once they've already started a bathroom remodel and removed the old fixture.</p><p>Tub-to-shower conversions are common in established homes around Highland Park and Settlers Ridge, where the original bathtub and valve have had decades of use.</p>
 
+
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Want to talk through the plumbing problem?</strong><p class="body-dispatch-text">Tell us what is affected, when the problem started and the ZIP code for the job.</p></div><a class="body-dispatch-call" href="tel:+15127376168">Call (512) 737-6168</a></section>
 <section class="leadsmart-intake" id="leadsmart-intake-f2" aria-labelledby="leadsmart-intake-f2-title">
 <h2 id="leadsmart-intake-f2-title">Shower valves, tub connections and leaking drains</h2>
 <p>For a shower, say if the valve or cartridge needs replacement, the diverter sticks, pressure is low or the temperature shifts. Mention a leak behind the wall or at a shower drain. For a bathtub, tell us if the faucet, drain or overflow leaks, or if this is new plumbing for a freestanding or walk-in tub. A new showerhead, rainfall fixture or thermostatic valve can change what connections need checking.</p>

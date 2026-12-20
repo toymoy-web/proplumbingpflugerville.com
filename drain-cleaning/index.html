@@ -40,6 +40,15 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
   .service-hero-early-call > a { max-inline-size: 100%; }
 }
 </style>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -97,6 +106,8 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 <div class="kick">Local Signature</div><h2>What Causes This in Pflugerville Homes</h2>
 <p>Pflugerville homes built in the 1980s and 1990s often still run galvanized drain lines. Decades of mineral scale and corrosion inside that pipe narrow the usable diameter until ordinary hair and grease finally seal it shut.</p><p>Newer homes have a different problem: expansive clay soil under the slab shifts with rainfall and drought cycles. That movement can offset or crack the drain line itself, which shows up as a drain that clogs again within weeks of being snaked.</p><p>On the older streets around <a href="/plumber-old-town-pflugerville-tx/">Old Town</a> and Highland Park, buildup inside aging drain lines is the usual culprit. In newer Blackhawk and Falcon Pointe sections, a clog is more often a one-off blockage than a worn pipe.</p>
 
+
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">More than one drain slowing down?</strong><p class="body-dispatch-text">Tell us which fixtures are affected and whether water is backing up now.</p></div><a class="body-dispatch-call" href="tel:+15127376168">Call (512) 737-6168</a></section>
 <section class="leadsmart-intake" id="leadsmart-intake-d0" aria-labelledby="leadsmart-intake-d0-title">
 <h2 id="leadsmart-intake-d0-title">Drain clearing in the kitchen, bath, basement and outside</h2>
 <p>For drain cleaning, say whether a kitchen or bathroom sink is slow, hair clogs the shower or bathtub, or water backs up into a laundry or basement floor drain. Mention gurgling, odor and whether another fixture triggers it. For a garage floor, patio, yard or outdoor drain, describe where the line ends if you know; plumbing drains and stormwater systems are different jobs.</p>
